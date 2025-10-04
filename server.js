@@ -10,7 +10,7 @@ app.use(cors());
 app.use(express.json());
 async function run(){
     try{
-        await mongoose.connect("mongodb://localhost:27017/ASK")
+        await mongoose.connect(process.env.url)
         console.log("Mongo connected")
     }
     catch(err){
